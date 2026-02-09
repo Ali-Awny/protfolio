@@ -22,6 +22,7 @@ body {
   align-items: center;
   padding: 20px 60px;
   background-color: #020617;
+  z-index: 1000;
 }
 
 .logo {
@@ -266,6 +267,7 @@ button:hover {
     font-size: 14px;
   }
 }
+
 
 
 
