@@ -1,0 +1,272 @@
+/* . to class. # to id */
+/* ctrl + slash = comment */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    
+}
+
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #020617;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links li a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #38bdf8;
+}
+
+#home {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #0f172a;
+  color: #ffffff;
+  text-align: center;
+}
+
+#home h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+#home p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  line-height: 1.5
+}
+
+button {
+  background-color: #38bdf8;
+  color: #0f172a;
+  cursor: pointer;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px; 
+  font-weight: bold; 
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0ea5e9; /* لون أغمق شويه على Hover */
+}
+
+#about {
+  padding: 100px 20px;
+  background-color:  #111827;
+  color: #ffffff;
+  text-align: center;
+}
+
+#about h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #38bdf8;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+#about p {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+#projects {
+  padding: 100px 20px;
+  background-color: #0f172a;
+  color: #ffffff;
+  text-align: center;
+}
+
+#projects h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #38bdf8;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+}
+
+.card {
+  background-color: #1e293b;
+  margin: 10px;
+  border-radius: 10px;
+  width: 300px;
+  height: 300px;
+  box-shadow: 0 0 20px #38bdf8, 0 10px 25px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s; /* حركة ناعمة لو Hover */
+  margin-bottom: 50px;
+}
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px #38bdf8, 0 15px 30px rgba(0,0,0,0.7);
+}
+
+.card img {
+  width: 100%;
+  height: 70%;
+  border-radius: 10px;
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+  position: relative;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.card h3 {
+  font-size: 24px;
+  margin: 10px;
+  margin-bottom: 3px;
+  color: #38bdf8;
+  text-align: left;
+  font-weight: bold;
+}
+
+.card p {
+  font-size: 15px;
+  margin: 0 15px;
+  color: #eee;
+  text-align: left;
+}
+
+/* Contact Section */
+#contact {
+  background-color: #0f172a; /* خلفية غامقة مختلفة عن المشاريع */
+  color: #ffffff;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  border-bottom: 3px solid #38bdf8; /* خط تحت العنوان */
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+/* Form Styling */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  margin: 0 auto 40px; /* يوسّط الفورم ويبعد عن البيانات */
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  resize: none;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #94a3b8; /* placeholder فاتح */
+}
+
+.contact-form button {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #0f172a;
+  background-color: #38bdf8; /* زرار فاتح */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #0ea5e9;
+  transform: translateY(-3px);
+}
+
+/* Contact Info */
+.contact-info p {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.contact-info a {
+  color: #38bdf8;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: 0.3s;
+}
+
+.contact-info a:hover {
+  color: #0ea5e9;
+  text-decoration: underline;
+}
+
+
+
+
+
+@media (max-width: 600px) {
+  #home h1 {
+    font-size: 36px;
+  }
+  
+  #home p {
+    font-size: 16px;
+  }
+  
+  #home button {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+}
+
+
+
+
